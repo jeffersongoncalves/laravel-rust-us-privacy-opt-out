@@ -2,6 +2,10 @@
 
 # Laravel Rust US Privacy Opt-Out
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy-opt-out?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-opt-out/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy-opt-out/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-opt-out/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-us-privacy-opt-out?style=flat-square)](LICENSE.md)
+
 US state privacy opt-outs for [Laravel for Rust](https://laravel.com/rust): an append-only ledger of the consumer's opt-outs of sale, targeted advertising and profiling, and of their consent to (or opt-out of) sensitive data processing, for users and anonymous visitors, with the consumer's state. Global Privacy Control is honored where the state law requires it (from [laravel-rust-us-privacy](https://github.com/jeffersongoncalves/laravel-rust-us-privacy)), `allows` applies each state's sensitive data rule, and an optional `POST` endpoint records the choices of your "Your Privacy Choices" links; a visitor's choices carry over on login.
 
 Rust port of [jeffersongoncalves/laravel-us-privacy-opt-out](https://github.com/jeffersongoncalves/laravel-us-privacy-opt-out).

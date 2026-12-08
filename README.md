@@ -18,8 +18,8 @@ Rust port of [jeffersongoncalves/laravel-us-privacy-opt-out](https://github.com/
 
 ```toml
 [dependencies]
-laravel-rust-us-privacy = "0.1"
-laravel-rust-us-privacy-opt-out = "0.1"
+jeffersongoncalves-laravel-rust-us-privacy = "0.1"
+jeffersongoncalves-laravel-rust-us-privacy-opt-out = "0.1"
 ```
 
 ```rust

@@ -10,8 +10,8 @@ keywords = ["laravel", "privacy", "opt-out", "gpc", "consent"]
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
-laravel-rust-us-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy" }
+laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+laravel-rust-us-privacy = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
